@@ -1,0 +1,1000 @@
+/* Global App Container */
+.app-container {
+  max-width: 940px;
+  margin: 24px auto;
+  padding: 24px 28px;
+  background-color: #ffffff;
+  border: 1px solid #d9d9d9;
+  border-radius: 6px;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.05);
+  box-sizing: border-box;
+}
+
+/* ===================================================
+   Header & Logo Styles
+   =================================================== */
+
+.header-section {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+.header-top-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 6px;
+}
+
+.logo-wrapper {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
+}
+
+.ludo-logo {
+  display: grid;
+  grid-template-columns: 14px 14px;
+  grid-template-rows: 14px 14px;
+  gap: 2px;
+  padding: 2px;
+  border: 1px solid #777777;
+  background-color: #ffffff;
+  border-radius: 2px;
+}
+
+.logo-box.red { background-color: #d32f2f; }
+.logo-box.green { background-color: #388e3c; }
+.logo-box.yellow { background-color: #fbc02d; }
+.logo-box.blue { background-color: #1976d2; }
+
+.header-section h1 {
+  font-size: 24px;
+  color: #222222;
+  margin: 0;
+}
+
+.subtitle {
+  font-size: 14px;
+  color: #666666;
+  margin-top: 4px;
+}
+
+.btn-header-home {
+  font-size: 13px;
+  padding: 6px 12px;
+  white-space: nowrap;
+}
+
+/* ===================================================
+   Player Selection Page (Home.jsx)
+   =================================================== */
+
+.home-container {
+  max-width: 540px;
+  margin: 0 auto;
+}
+
+.selection-section {
+  margin-bottom: 20px;
+}
+
+.section-label-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 8px;
+}
+
+.section-label {
+  font-weight: bold;
+  font-size: 14px;
+  color: #333333;
+}
+
+.selected-count-badge {
+  font-size: 12px;
+  font-weight: bold;
+  color: #2e7d32;
+  background-color: #e8f5e9;
+  border: 1px solid #a5d6a7;
+  padding: 2px 8px;
+  border-radius: 4px;
+}
+
+.player-count-buttons {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 16px;
+}
+
+.count-btn {
+  flex: 1;
+  padding: 10px;
+  font-size: 14px;
+  font-family: inherit;
+  background-color: #f9f9f9;
+  border: 1px solid #cccccc;
+  border-radius: 4px;
+  cursor: pointer;
+  color: #333333;
+  font-weight: 500;
+  transition: background-color 0.15s ease;
+}
+
+.count-btn:hover {
+  background-color: #f0f0f0;
+}
+
+.count-btn.active {
+  background-color: #2e7d32;
+  color: #ffffff;
+  border-color: #2e7d32;
+  font-weight: bold;
+}
+
+.player-input-list {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.player-input-row {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 8px 12px;
+  border: 1px solid #e2e2e2;
+  border-radius: 4px;
+  background-color: #fafafa;
+}
+
+.color-circle {
+  width: 18px;
+  height: 18px;
+  border-radius: 50%;
+  border: 1px solid rgba(0, 0, 0, 0.25);
+  flex-shrink: 0;
+}
+
+.player-input-label {
+  font-size: 14px;
+  font-weight: bold;
+  min-width: 140px;
+  color: #444444;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.player-name-field {
+  flex: 1;
+  padding: 8px 10px;
+  font-size: 14px;
+  font-family: inherit;
+  border: 1px solid #cccccc;
+  border-radius: 4px;
+  outline: none;
+  min-width: 0;
+}
+
+.player-name-field:focus {
+  border-color: #1976d2;
+}
+
+.btn-primary {
+  width: 100%;
+  padding: 12px;
+  font-size: 15px;
+  font-family: inherit;
+  font-weight: bold;
+  background-color: #d32f2f;
+  color: #ffffff;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  margin-top: 6px;
+  margin-bottom: 22px;
+  transition: background-color 0.15s ease;
+}
+
+.btn-primary:hover {
+  background-color: #b71c1c;
+}
+
+.how-to-play {
+  border-top: 1px solid #e8e8e8;
+  padding-top: 16px;
+  font-size: 13px;
+  color: #555555;
+  text-align: left;
+}
+
+.how-to-play h3 {
+  font-size: 14px;
+  margin-bottom: 8px;
+  color: #222222;
+}
+
+.how-to-play ol {
+  padding-left: 20px;
+}
+
+.how-to-play li {
+  margin-bottom: 4px;
+}
+
+/* ===================================================
+   Scoreboard Component Styles
+   =================================================== */
+
+.scoreboard-container {
+  margin: 14px 0 18px 0;
+  padding: 14px 16px;
+  border: 1px solid #e0e0e0;
+  border-radius: 6px;
+  background-color: #fafafa;
+}
+
+.scoreboard-header {
+  margin-bottom: 12px;
+  text-align: center;
+}
+
+.scoreboard-header h3 {
+  font-size: 14px;
+  color: #444444;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  margin: 0;
+}
+
+.score-cards-row {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-bottom: 12px;
+}
+
+.player-score-card {
+  flex: 1 1 125px;
+  min-width: 120px;
+  max-width: 150px;
+  padding: 10px 8px;
+  background-color: #ffffff;
+  border: 1px solid #dcdcdc;
+  border-radius: 4px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 5px;
+  position: relative;
+  transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.turn-badge {
+  font-size: 10px;
+  font-weight: bold;
+  text-transform: uppercase;
+  border: 1px solid currentColor;
+  padding: 2px 6px;
+  border-radius: 10px;
+  line-height: 1;
+}
+
+.tokens-home-badge {
+  font-size: 11px;
+  color: #555555;
+  font-weight: bold;
+  background-color: #f0f0f0;
+  padding: 2px 6px;
+  border-radius: 4px;
+}
+
+.card-top {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  width: 100%;
+  justify-content: center;
+}
+
+.player-card-name {
+  font-size: 13px;
+  font-weight: bold;
+  color: #333333;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  max-width: 85px;
+}
+
+.score-number {
+  font-size: 28px;
+  font-weight: bold;
+  color: #222222;
+  line-height: 1.1;
+  padding: 2px 0;
+}
+
+.score-label {
+  font-size: 11px;
+  font-weight: bold;
+  color: #777777;
+  letter-spacing: 0.5px;
+  margin-top: 2px;
+}
+
+.reset-container {
+  text-align: center;
+}
+
+.btn-reset {
+  padding: 6px 16px;
+  font-size: 12px;
+  font-family: inherit;
+  font-weight: bold;
+  color: #666666;
+  background-color: #ffffff;
+  border: 1px solid #cccccc;
+  border-radius: 4px;
+  cursor: pointer;
+  transition: background-color 0.15s ease;
+}
+
+.btn-reset:hover {
+  background-color: #eeeeee;
+  color: #222222;
+}
+
+/* ===================================================
+   Game Play Area (Desktop Side-by-Side & Mobile Stack)
+   =================================================== */
+
+.game-play-area {
+  display: flex;
+  flex-direction: row;
+  align-items: flex-start;
+  justify-content: center;
+  gap: 24px;
+  margin-top: 10px;
+}
+
+.board-column {
+  flex: 1 1 500px;
+  max-width: 510px;
+}
+
+.controls-column {
+  flex: 0 0 280px;
+  max-width: 300px;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+/* ===================================================
+   15x15 Traditional Ludo Board Styles
+   =================================================== */
+
+.ludo-board-wrapper {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 100%;
+}
+
+.ludo-board {
+  width: 100%;
+  aspect-ratio: 1 / 1;
+  display: grid;
+  grid-template-columns: repeat(15, 1fr);
+  grid-template-rows: repeat(15, 1fr);
+  border: 2px solid #222222;
+  background-color: #ffffff;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+}
+
+.ludo-home {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: 1px solid #222222;
+  box-sizing: border-box;
+}
+
+.home-red { grid-row: 1 / 7; grid-column: 1 / 7; }
+.home-green { grid-row: 1 / 7; grid-column: 10 / 16; }
+.home-blue { grid-row: 10 / 16; grid-column: 1 / 7; }
+.home-yellow { grid-row: 10 / 16; grid-column: 10 / 16; }
+
+.home-inner-box {
+  width: 72%;
+  height: 72%;
+  background-color: #ffffff;
+  border: 1px solid rgba(0, 0, 0, 0.3);
+  border-radius: 4px;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  grid-template-rows: 1fr 1fr;
+  gap: 12%;
+  padding: 12%;
+  box-sizing: border-box;
+}
+
+.token-pocket {
+  background-color: #f2f2f2;
+  border: 1px solid #cccccc;
+  border-radius: 50%;
+  width: 100%;
+  height: 100%;
+  aspect-ratio: 1 / 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-sizing: border-box;
+  padding: 2px;
+}
+
+/* Ludo Tokens */
+.ludo-token {
+  width: 86%;
+  height: 86%;
+  border-radius: 50%;
+  border: 2px solid #ffffff;
+  box-shadow: 0 0 0 1px rgba(0, 0, 0, 0.4), 0 2px 4px rgba(0, 0, 0, 0.3);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-sizing: border-box;
+  padding: 0;
+  outline: none;
+  cursor: default;
+  transition: transform 0.12s ease;
+}
+
+.token-inner-dot {
+  width: 32%;
+  height: 32%;
+  background-color: #ffffff;
+  border-radius: 50%;
+}
+
+/* Movable Token Styling */
+.ludo-token.movable-token {
+  cursor: pointer;
+  outline: 2.5px solid #000000;
+  box-shadow: 0 0 0 2px #ffffff, 0 2px 6px rgba(0, 0, 0, 0.5);
+}
+
+.ludo-token.movable-token:hover,
+.ludo-token.movable-token:focus {
+  transform: scale(1.15);
+}
+
+/* Center 3x3 Goal Area */
+.center-goal {
+  grid-row: 7 / 10;
+  grid-column: 7 / 10;
+  position: relative;
+  width: 100%;
+  height: 100%;
+  border: 1px solid #222222;
+  box-sizing: border-box;
+  overflow: hidden;
+}
+
+.triangle {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.triangle-green {
+  background-color: #388e3c;
+  clip-path: polygon(0 0, 100% 0, 50% 50%);
+}
+
+.triangle-yellow {
+  background-color: #fbc02d;
+  clip-path: polygon(100% 0, 100% 100%, 50% 50%);
+}
+
+.triangle-blue {
+  background-color: #1976d2;
+  clip-path: polygon(0 100%, 100% 100%, 50% 50%);
+}
+
+.triangle-red {
+  background-color: #d32f2f;
+  clip-path: polygon(0 0, 0 100%, 50% 50%);
+}
+
+.finished-tokens-group {
+  display: flex;
+  gap: 2px;
+  position: absolute;
+  z-index: 2;
+}
+
+.mini-finished-token {
+  font-size: 11px;
+  color: #ffffff;
+  font-weight: bold;
+}
+
+/* Movement Cells */
+.board-cell {
+  border: 0.5px solid #777777;
+  width: 100%;
+  height: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-sizing: border-box;
+  position: relative;
+  padding: 1px;
+}
+
+.home-lane-cell {
+  border: 0.5px solid rgba(0, 0, 0, 0.25);
+}
+
+.star-icon {
+  font-size: 14px;
+  line-height: 1;
+  color: #222222;
+  user-select: none;
+}
+
+.star-icon.white-star {
+  color: #ffffff;
+}
+
+/* Adaptive Multi-Token Cell Grids */
+.cell-tokens-container {
+  width: 100%;
+  height: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-sizing: border-box;
+}
+
+.cell-tokens-container.multi-tokens-4 {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  grid-template-rows: 1fr 1fr;
+  gap: 1px;
+  padding: 1px;
+}
+
+.cell-tokens-container.multi-tokens-9 {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  grid-template-rows: repeat(3, 1fr);
+  gap: 0.5px;
+  padding: 0.5px;
+}
+
+.cell-tokens-container.multi-tokens-16 {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  grid-template-rows: repeat(4, 1fr);
+  gap: 0.5px;
+  padding: 0.5px;
+}
+
+.cell-tokens-container.multi-tokens-4 .ludo-token,
+.cell-tokens-container.multi-tokens-9 .ludo-token,
+.cell-tokens-container.multi-tokens-16 .ludo-token {
+  width: 100%;
+  height: 100%;
+}
+
+.cell-tokens-container.multi-tokens-9 .ludo-token,
+.cell-tokens-container.multi-tokens-16 .ludo-token {
+  border-width: 1px;
+}
+
+.cell-tokens-container.multi-tokens-16 .token-inner-dot {
+  width: 25%;
+  height: 25%;
+}
+
+/* ===================================================
+   Dice and Controls Styles
+   =================================================== */
+
+.dice-container {
+  padding: 16px;
+  border: 1px solid #e0e0e0;
+  border-radius: 6px;
+  background-color: #fafafa;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 12px;
+  box-sizing: border-box;
+}
+
+.turn-indicator {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 14px;
+  color: #333333;
+}
+
+.turn-text strong {
+  color: #222222;
+}
+
+.dice-display-area {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.dice-face {
+  width: 58px;
+  height: 58px;
+  background-color: #ffffff;
+  border: 2px solid #333333;
+  border-radius: 6px;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  grid-template-rows: repeat(3, 1fr);
+  padding: 6px;
+  box-sizing: border-box;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.12);
+}
+
+.dice-dot-cell {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.dice-dot-cell.has-dot::after {
+  content: '';
+  width: 8px;
+  height: 8px;
+  background-color: #222222;
+  border-radius: 50%;
+}
+
+.dice-controls {
+  display: flex;
+  justify-content: center;
+  width: 100%;
+}
+
+.btn-roll-dice {
+  width: 100%;
+  padding: 10px 18px;
+  font-size: 14px;
+  font-family: inherit;
+  font-weight: bold;
+  background-color: #d32f2f;
+  color: #ffffff;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  transition: background-color 0.15s ease;
+}
+
+.btn-roll-dice:hover:not(:disabled) {
+  background-color: #b71c1c;
+}
+
+.btn-roll-dice:disabled {
+  background-color: #e0e0e0;
+  color: #888888;
+  cursor: not-allowed;
+}
+
+.finished-tokens-tracker {
+  display: flex;
+  gap: 6px;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+.finished-pill {
+  font-size: 11px;
+  background-color: #eeeeee;
+  color: #444444;
+  padding: 3px 6px;
+  border-radius: 4px;
+  font-weight: bold;
+}
+
+.restart-action-wrapper {
+  width: 100%;
+}
+
+.btn-restart-game {
+  width: 100%;
+  padding: 10px 18px;
+  font-size: 14px;
+  font-family: inherit;
+  font-weight: bold;
+  background-color: #fff8e1;
+  color: #e65100;
+  border: 1px solid #ffb74d;
+  border-radius: 4px;
+  cursor: pointer;
+  transition: background-color 0.15s ease;
+}
+
+.btn-restart-game:hover {
+  background-color: #ffe0b2;
+}
+
+.btn-secondary {
+  display: inline-block;
+  padding: 8px 18px;
+  font-size: 13px;
+  font-family: inherit;
+  font-weight: bold;
+  background-color: #ffffff;
+  color: #333333;
+  border: 1px solid #999999;
+  border-radius: 4px;
+  text-decoration: none;
+  cursor: pointer;
+  transition: background-color 0.15s ease;
+}
+
+.btn-secondary:hover {
+  background-color: #f2f2f2;
+}
+
+/* ===================================================
+   Winner Modal Styles
+   =================================================== */
+
+.modal-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100vw;
+  height: 100vh;
+  background-color: rgba(0, 0, 0, 0.5);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 1000;
+  padding: 16px;
+  box-sizing: border-box;
+}
+
+.winner-modal-card {
+  position: relative;
+  background-color: #ffffff;
+  border: 2px solid #2e7d32;
+  border-radius: 8px;
+  padding: 24px 20px;
+  max-width: 400px;
+  width: 100%;
+  text-align: center;
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.2);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 12px;
+  box-sizing: border-box;
+}
+
+.btn-modal-close {
+  position: absolute;
+  top: 10px;
+  right: 12px;
+  background: none;
+  border: none;
+  font-size: 22px;
+  color: #777777;
+  cursor: pointer;
+  line-height: 1;
+  padding: 4px 8px;
+  border-radius: 4px;
+  transition: background-color 0.15s ease, color 0.15s ease;
+}
+
+.btn-modal-close:hover,
+.btn-modal-close:focus {
+  background-color: #f0f0f0;
+  color: #222222;
+  outline: none;
+}
+
+.trophy-icon {
+  font-size: 40px;
+  line-height: 1;
+}
+
+.winner-modal-card h2 {
+  font-size: 22px;
+  color: #2e7d32;
+  margin: 0;
+}
+
+.winner-player-info {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 15px;
+  color: #222222;
+}
+
+.winner-message {
+  font-size: 13px;
+  color: #555555;
+  margin: 0;
+}
+
+.winner-stats-badge {
+  font-size: 13px;
+  font-weight: bold;
+  color: #2e7d32;
+  background-color: #e8f5e9;
+  border: 1px solid #a5d6a7;
+  padding: 4px 12px;
+  border-radius: 4px;
+}
+
+.modal-actions {
+  display: flex;
+  gap: 10px;
+  width: 100%;
+  margin-top: 6px;
+}
+
+.btn-modal-restart {
+  flex: 1;
+  padding: 10px 14px;
+  font-size: 14px;
+  font-family: inherit;
+  font-weight: bold;
+  background-color: #2e7d32;
+  color: #ffffff;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  transition: background-color 0.15s ease;
+}
+
+.btn-modal-restart:hover {
+  background-color: #1b5e20;
+}
+
+.btn-modal-home {
+  flex: 1;
+  padding: 10px 14px;
+  font-size: 14px;
+  font-family: inherit;
+  font-weight: bold;
+  background-color: #ffffff;
+  color: #333333;
+  border: 1px solid #888888;
+  border-radius: 4px;
+  cursor: pointer;
+  transition: background-color 0.15s ease;
+}
+
+.btn-modal-home:hover {
+  background-color: #f0f0f0;
+}
+
+/* ===================================================
+   Responsive Media Queries (320px to 859px)
+   =================================================== */
+
+@media (max-width: 859px) {
+  .app-container {
+    max-width: 580px;
+  }
+
+  .game-play-area {
+    flex-direction: column;
+    align-items: center;
+    gap: 16px;
+  }
+
+  .board-column,
+  .controls-column {
+    width: 100%;
+    max-width: 510px;
+  }
+
+  .controls-column {
+    flex: auto;
+  }
+}
+
+@media (max-width: 540px) {
+  .app-container {
+    margin: 8px auto;
+    padding: 14px 10px;
+  }
+
+  .header-top-row,
+  .player-count-buttons,
+  .modal-actions {
+    flex-direction: column;
+  }
+
+  .header-top-row { gap: 8px; }
+
+  .player-input-row {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 6px;
+  }
+
+  .player-input-label {
+    min-width: auto;
+    width: 100%;
+  }
+
+  .player-name-field {
+    width: 100%;
+    box-sizing: border-box;
+  }
+
+  .score-cards-row {
+    gap: 8px;
+  }
+
+  .player-score-card {
+    flex: 1 1 calc(50% - 8px);
+    max-width: 100%;
+  }
+
+  .star-icon {
+    font-size: 10px;
+  }
+}
+
+@media (max-width: 375px) {
+  .header-section h1 {
+    font-size: 20px;
+  }
+
+  .score-number {
+    font-size: 24px;
+  }
+
+  .dice-face {
+    width: 50px;
+    height: 50px;
+    padding: 4px;
+  }
+
+  .dice-dot-cell.has-dot::after {
+    width: 6px;
+    height: 6px;
+  }
+
+  .ludo-token {
+    border-width: 1.5px;
+  }
+
+  .ludo-token.movable-token {
+    outline-width: 1.5px;
+  }
+
+  .cell-tokens-container.multi-tokens-9 .ludo-token,
+  .cell-tokens-container.multi-tokens-16 .ludo-token {
+    border-width: 0.5px;
+  }
+}
